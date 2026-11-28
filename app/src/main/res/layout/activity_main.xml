@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="160dp"
+        android:layout_gravity="center"
+        android:text="Amazon"
+        android:textStyle="bold"
+        android:textSize="55dp"
+        android:fontFamily="@font/google_sans_flex_family"
+        android:textColor="@color/white"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="View"
+        android:textStyle="bold"
+        android:textSize="55dp"
+        android:fontFamily="@font/google_sans_flex_family"
+        android:textColor="#8adf76"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="25dp"
+        android:textAlignment="center"
+        android:text="Monitoramento em tempo real da floresta, direto dos sensores nas árvores."
+        android:textSize="16dp"
+        android:fontFamily="@font/google_sans_flex_family"
+        />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginStart="30dp"
+        android:text="ENTRAR"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:backgroundTint="#8adf76"
+        android:fontFamily="@font/google_sans_flex_family"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="60dp"
+        android:padding="25dp"
+        android:textAlignment="center"
+        android:text="Acesso restrito a autoridades e órgãos credenciados."
+        android:textSize="13dp"
+        android:fontFamily="@font/google_sans_flex_family"
+        />
+
+</LinearLayout>
