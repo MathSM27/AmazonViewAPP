@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="verde">#8ADF76</color>
+    <color name="cinza_texto">#B7B7B7</color>
+    <color name="cinza_card">#343A36</color>
+    <color name="vermelho">#CF2311</color>
 </resources>

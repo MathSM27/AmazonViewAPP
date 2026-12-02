@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">AmazonView</string>
+    <string name="TituloRegiao">Região</string>
+    <string name="editar_regiao">Editar região</string>
+    <string name="regiao_nao_encontrada">Região não encontrada</string>
+    <string name="regiao_atualizada">Região atualizada</string>
+    <string name="regiao_cadastrada">Região cadastrada</string>
 </resources>
